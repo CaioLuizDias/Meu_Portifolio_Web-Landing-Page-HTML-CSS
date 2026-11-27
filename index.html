@@ -9,11 +9,12 @@
 <body>
   <header class="topo">
     <div class="container topo-conteudo">
-      <span class="marca">Caio.dev</span>
+      <a href="#" class="marca">Caio.dev</a>
       <nav aria-label="Navegação principal">
         <ul class="menu">
           <li><a href="#sobre">Sobre</a></li>
           <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#projetos">Projetos</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
       </nav>
@@ -26,20 +27,38 @@
         <p class="tag">Análise e Desenvolvimento de Sistemas • HTML5 &amp; CSS3</p>
         <h1>Construindo interfaces web claras, organizadas e responsivas.</h1>
         <p class="descricao">
-          Estudante de ADS na Anhanguera e em formação em Desenvolvimento Web.
-          Focado em boas práticas de estruturação, layout responsivo e transição para TI.
+          Estudante de ADS na Anhanguera Educacional e em formação em Desenvolvimento Web.
+          Em transição de carreira para TI, com foco em estruturação semântica, layout responsivo e boas práticas.
         </p>
-        <a class="botao" href="#habilidades">Ver competências</a>
+        <div class="acoes-hero">
+          <a
+            class="botao"
+            href="https://www.linkedin.com/in/caio-luiz-dias-19438a100/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Conectar no LinkedIn
+          </a>
+          <a
+            class="botao botao-secundario"
+            href="https://github.com/CaioLuizDias"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver GitHub
+          </a>
+        </div>
       </div>
     </section>
 
     <section id="sobre" class="secao">
       <div class="container">
-        <h2>Sobre o projeto</h2>
+        <h2>Sobre mim</h2>
         <p>
-          Esta página foi desenvolvida com HTML5 semântico e CSS3 puro como parte da minha
-          evolução prática nos estudos de desenvolvimento web, aplicando organização de layout,
-          espaçamento consistente e adaptação para diferentes tamanhos de tela.
+          Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) na Anhanguera e venho consolidando
+          minha base prática em Desenvolvimento Web com HTML5 e CSS3. Trago de experiências anteriores
+          organização, atenção a detalhes, cumprimento de prazos e resolução de problemas — competências que
+          agora aplico na criação de páginas e interfaces web.
         </p>
       </div>
     </section>
@@ -50,24 +69,85 @@
         <div class="cards">
           <article class="card">
             <h3>HTML5 Semântico</h3>
-            <p>Estruturação clara de páginas, acessibilidade básica e marcação organizada.</p>
+            <p>Estruturação clara de páginas, hierarquia de títulos, acessibilidade básica e código organizado.</p>
           </article>
           <article class="card">
             <h3>CSS3 e Responsividade</h3>
-            <p>Layout com Flexbox/Grid, variáveis CSS e adaptação para dispositivos móveis.</p>
+            <p>Estilização moderna com variáveis CSS, Flexbox, Grid e adaptação para celular e desktop.</p>
           </article>
           <article class="card">
-            <h3>Lógica e ADS</h3>
-            <p>Fundamentos de programação, resolução de problemas e visão de processos.</p>
+            <h3>Git, GitHub e ADS</h3>
+            <p>Versionamento inicial de projetos, hospedagem com GitHub Pages e fundamentos de lógica e sistemas.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="secao">
+      <div class="container">
+        <h2>Projetos em prática</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="badge">HTML5 • CSS3</span>
+            <h3>Landing Page de Portfólio</h3>
+            <p>
+              Página pessoal responsiva desenvolvida do zero para apresentar minha transição de carreira,
+              habilidades técnicas e links profissionais.
+            </p>
+            <a
+              class="link-projeto"
+              href="https://github.com/CaioLuizDias/Meu_Portifolio_Web-Landing-Page-HTML-CSS"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver código no GitHub →
+            </a>
+          </article>
+
+          <article class="card card-em-breve">
+            <span class="badge">Em andamento</span>
+            <h3>Próximo Projeto Web</h3>
+            <p>
+              Espaço reservado para o próximo desafio prático dos estudos de Desenvolvimento Web na Udemy e ADS.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="secao secao-alt">
+      <div class="container">
+        <h2>Vamos conversar?</h2>
+        <p class="descricao">
+          Estou aberto a conexões, dicas de carreira e oportunidades de Estágio ou Desenvolvedor Júnior em TI.
+        </p>
+        <div class="links-contato">
+          <a
+            class="card-link"
+            href="https://www.linkedin.com/in/caio-luiz-dias-19438a100/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <strong>LinkedIn</strong>
+            <span>/in/caio-luiz-dias-19438a100</span>
+          </a>
+          <a
+            class="card-link"
+            href="https://github.com/CaioLuizDias"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <strong>GitHub</strong>
+            <span>github.com/CaioLuizDias</span>
+          </a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer id="contato" class="rodape">
+  <footer class="rodape">
     <div class="container">
-      <p>Projeto prático de HTML5 e CSS3 — Caio Luiz Dias</p>
+      <p>Desenvolvido por Caio Luiz Dias • HTML5 &amp; CSS3</p>
     </div>
   </footer>
 </body>
